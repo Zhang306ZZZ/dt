@@ -1,0 +1,19 @@
+# Datasets
+battle_images/
+my_yolo_dataset/
+raw_images/
+video/
+
+# Logs and History
+processed_history.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Virtual Environment
+venv/
+.env
