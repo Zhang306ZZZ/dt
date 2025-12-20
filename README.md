@@ -1,10 +1,10 @@
 # Delta Force AI (AimMaster)
 
-这是一个基于 YOLOv8/YOLO11 和 PID 控制算法的《三角洲行动》视觉辅助/自动瞄准项目。本项目仅供学习和研究计算机视觉与自动化控制算法使用，**请勿用于网络游戏作弊**。
+这是一个基于 YOLOv8和 PID 控制算法的《三角洲行动》视觉辅助/自动瞄准项目。本项目仅供学习和研究计算机视觉与自动化控制算法使用，**请勿用于网络游戏作弊**。
 
 ## ✨ 功能特性
 
-*   **高性能目标检测**: 使用 Ultralytics YOLO (v8/v11) 进行实时敌人检测。
+*   **高性能目标检测**: 使用 Ultralytics YOLO (v8) 进行实时敌人检测。
 *   **TensorRT 加速**: 支持将模型导出为 TensorRT (`.engine`) 格式，大幅提升推理速度（FPS）。
 *   **平滑自瞄**: 内置 PID 控制器 (Proportional-Integral-Derivative)，实现拟人化的平滑鼠标移动，减少机械感。
 *   **高度可配置**:
@@ -74,7 +74,7 @@ python main.py
 
 | 变量名 | 说明 | 默认值 |
 | :--- | :--- | :--- |
-| `MODEL_PATH` | 模型文件路径 (.pt 或 .engine) | `'runs/.../best.engine'` |
+| `MODEL_PATH` | 模型文件路径 (.pt 或 .engine) | `'runs/.../best.engine'`(V4是靶场能用的模型，识别率极高) |
 | `AIM_ENABLED` | 是否开启自瞄 | `True` |
 | `AIM_KEY` | 触发自瞄的按键代码 (Win32 API) | `0x02` (右键) |
 | `AIM_HEAD` | 是否优先锁头 | `True` |
@@ -92,4 +92,3 @@ python main.py
 *   **严禁将本项目用于任何商业用途或破坏游戏公平性的行为。**
 
 ---
-*Created by AimMaster Team*
